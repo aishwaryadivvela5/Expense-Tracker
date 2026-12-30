@@ -1,47 +1,69 @@
-💰 Python Expense Tracker
+# 💰 Python Expense Tracker
 
-📌 Project Overview
+A beginner-friendly, console-based Python application developed to help users record, manage, and track their daily expenses efficiently. This project provides a simple way to maintain expense records and monitor spending activities.
 
-The Expense Tracker is a Python-based application developed to help users record, manage, and monitor their daily expenses efficiently. It provides a simple way to keep track of spending activities and maintain better financial management.
+---
 
-This project was developed as part of my Python programming learning journey to strengthen my practical coding skills and gain hands-on experience in application development.
+## 📌 Features
 
-✨ Features
+1. **Expense Management**
+   - Add and manage daily expenses.
+2. **Expense Tracking**
+   - Keep track of recorded expenses.
+3. **Expense Records**
+   - View and maintain expense details.
+4. **Modular Code Organization**
+   - Uses separate Python files to keep the code organized and maintainable.
 
-Add and record daily expenses.
+---
 
-Manage expense details.
+## 🏗️ Architecture & Code Organization
 
-View recorded expenses.
+The project follows a modular programming approach:
 
-Track spending activities.
+- **`main.py`**
+  - Main entry point of the application.
+  - Coordinates the execution of the Expense Tracker.
 
-Organize financial records.
+- **`expense_manager.py`**
+  - Handles the expense management functionality.
+  - Organizes operations related to expense records.
 
-🛠️ Technologies Used
+   ---
 
-Programming Language: Python
+## 📂 Project Structure
 
-Development Environment: Visual Studio Code
+```text
+Python-Expense-Tracker/
+│
+├── main.py              # Main application file
+├── expense_manager.py   # Expense management operations
+└── README.md            # Project documentation
+```
+---
 
-🎯 Project Objective
+## 🛠️ Technologies Used
 
-The main objective of this project is to apply Python programming concepts to develop a practical application while improving problem-solving abilities and programming skills.
+- **Programming Language:** Python
+- **Code Editor:** Visual Studio Code
+- **Concepts:** Functions, Modules, Conditional Statements, Loops, and Data Handling.
 
-👩‍💻 Developer
+---
 
-Aishwarya Divvela
+## 🎯 Project Objective
 
-Computer Science and Engineering Student
+The main objective of this project is to develop a simple expense management application while gaining practical experience in Python programming, modular development, and problem-solving.
 
-🚀 Future Enhancements
+---
 
-Add expense categories.
+## 👤 Author
 
-Generate monthly expense summaries.
+- **Developer:** Aishwarya Divvela
+- **Project:** Python Expense Tracker
+- **Domain:** Python Development
 
-Include data visualization.
+---
 
-Develop a graphical user interface.
+*Learning, building, and growing through technology!*
 
-Continuously learning, building, and improving through practical projects!
+#Python #ExpenseTracker #PythonProject #PythonProgramming
